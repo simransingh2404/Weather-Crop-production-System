@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Advisory System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>🌾 Weather-Based Crop Advisory System</h1>
+    <form method="POST">
+        <input type="text" name="N" placeholder="Nitrogen">
+        <input type="text" name="P" placeholder="Phosphorus">
+        <input type="text" name="K" placeholder="Potassium">
+        <input type="text" name="temperature" placeholder="Temperature">
+        <input type="text" name="humidity" placeholder="Humidity">
+        <input type="text" name="ph" placeholder="pH">
+        <input type="text" name="rainfall" placeholder="Rainfall">
+        <button type="submit">Get Recommendation</button>
+    </form>
+    {% if prediction %}
+<div class="result-card">
+    <h2>🌱 Recommended Crop</h2>
+    <p>{{ prediction }}</p>
+</div>
+{% endif %}
+</body>
+</html>

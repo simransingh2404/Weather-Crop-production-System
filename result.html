@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Result</title>
+</head>
+<body>
+    <h2>🌾 Recommended Crop: {{ prediction }}</h2>
+    <img src="{{ url_for('static', filename=chart) }}" alt="NPK Chart" width="400">
+    <br>
+    <a href="/">Go Back</a>
+</body>
+</html>
